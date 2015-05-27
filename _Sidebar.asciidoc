@@ -9,5 +9,6 @@
 * link:War[]
 * link:Terrorism[]
 * link:WTC[]
+* link:HumanRights[]
 * link:Consumption[]
 * link:USA[]
