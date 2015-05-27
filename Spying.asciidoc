@@ -1,0 +1,13 @@
+= Spying
+
+[quote, Edward Snowden (*1983), https://www.facebook.com/ad.curtis.12/posts/10151521476952613]
+____
+I believe that at this point in history, the greatest danger to our freedom and way of life comes from the reasonable fear of omniscient State powers kept in check by nothing more than policy documents.
+____
+
+== Data security and privacy?
+These are practically abolished. Everybody gets observed by the NSA. Merciless!
+
+== Movies
+You should definitely watch this movie:
+* https://citizenfourfilm.com/[citizenfour]
